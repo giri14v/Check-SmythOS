@@ -1,0 +1,113 @@
+{
+  "item": [
+    {
+      "id": "38817f60-2952-4e89-9dd5-ca59048fdf33",
+      "name": "Receives webhook events from various tools containing user activity data",
+      "request": {
+        "name": "Receives webhook events from various tools containing user activity data",
+        "description": {},
+        "url": {
+          "path": [
+            "api",
+            "api",
+            "events"
+          ],
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "text/plain"
+          }
+        ],
+        "method": "POST",
+        "auth": null,
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": [
+        {
+          "id": "126ee715-863b-4646-b30c-12f5b4bb4d21",
+          "name": "response",
+          "originalRequest": {
+            "url": {
+              "path": [
+                "api",
+                "api",
+                "events"
+              ],
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "text/plain"
+              }
+            ],
+            "method": "POST",
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "text/plain"
+            }
+          ],
+          "body": "Duis nisi cupida",
+          "cookie": [],
+          "_postman_previewlanguage": "text"
+        }
+      ],
+      "event": [],
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      }
+    }
+  ],
+  "event": [],
+  "variable": [
+    {
+      "type": "string",
+      "value": "https://cmfhu5e9acfw923qudngpok3p.agent.pa.smyth.ai",
+      "key": "baseUrl"
+    }
+  ],
+  "info": {
+    "_postman_id": "7f49b213-c7eb-4e43-9e9b-f20a9d806b8f",
+    "name": "Context-Switch Saver (Google Sheets Edition)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": {
+      "content": "A streamlined agent that efficiently updates values in Google Sheets via API calls, ensuring seamless data management and integration.",
+      "type": "text/plain"
+    }
+  }
+}
